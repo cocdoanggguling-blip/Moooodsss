@@ -1,0 +1,23 @@
+{
+  "parent": "astralrpg:first_skill",
+  "display": {
+    "icon": {
+      "item": "astralrpg:oblivion_dew"
+    },
+    "title": {
+      "translate": "advancement.astralrpg.level_twenty.title"
+    },
+    "description": {
+      "translate": "advancement.astralrpg.level_twenty.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "reach_level_20": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

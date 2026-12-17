@@ -1,0 +1,22 @@
+{
+  "parent": "astralrpg:first_level",
+  "display": {
+    "icon": {
+      "item": "astralrpg:silent_step"
+    },
+    "title": {
+      "translate": "advancement.astralrpg.stage_two.title"
+    },
+    "description": {
+      "translate": "advancement.astralrpg.stage_two.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "reach_stage_2": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

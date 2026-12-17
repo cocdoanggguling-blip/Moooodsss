@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "astralrpg:astral_codex"
+    },
+    "title": {
+      "translate": "advancement.astralrpg.root.title"
+    },
+    "description": {
+      "translate": "advancement.astralrpg.root.desc"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "codex_received": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

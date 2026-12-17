@@ -1,0 +1,22 @@
+{
+  "parent": "astralrpg:root",
+  "display": {
+    "icon": {
+      "item": "astralrpg:star_shard"
+    },
+    "title": {
+      "translate": "advancement.astralrpg.first_level.title"
+    },
+    "description": {
+      "translate": "advancement.astralrpg.first_level.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "reach_level_2": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

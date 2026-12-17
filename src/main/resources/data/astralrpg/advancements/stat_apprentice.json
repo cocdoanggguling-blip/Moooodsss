@@ -1,0 +1,22 @@
+{
+  "parent": "astralrpg:first_level",
+  "display": {
+    "icon": {
+      "item": "astralrpg:mana_dew"
+    },
+    "title": {
+      "translate": "advancement.astralrpg.stat_apprentice.title"
+    },
+    "description": {
+      "translate": "advancement.astralrpg.stat_apprentice.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "total_stats_10": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

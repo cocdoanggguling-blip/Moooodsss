@@ -1,0 +1,7 @@
+* text=auto
+
+# Script Gradle harus tetap LF/CRLF yang benar di semua OS
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary

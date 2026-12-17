@@ -1,0 +1,22 @@
+{
+  "parent": "astralrpg:first_level",
+  "display": {
+    "icon": {
+      "item": "astralrpg:crimson_fury"
+    },
+    "title": {
+      "translate": "advancement.astralrpg.first_skill.title"
+    },
+    "description": {
+      "translate": "advancement.astralrpg.first_skill.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock_any_skill": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

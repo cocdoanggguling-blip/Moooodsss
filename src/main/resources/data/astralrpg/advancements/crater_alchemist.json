@@ -1,0 +1,22 @@
+{
+  "parent": "astralrpg:root",
+  "display": {
+    "icon": {
+      "item": "astralrpg:star_blood"
+    },
+    "title": {
+      "translate": "advancement.astralrpg.crater_alchemist.title"
+    },
+    "description": {
+      "translate": "advancement.astralrpg.crater_alchemist.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "brew_crater_potion": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

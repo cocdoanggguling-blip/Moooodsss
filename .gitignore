@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+
+# Forge dev environment
+run/
+run-data/
+logs/
+*.log
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.vscode/
+.settings/
+.classpath
+.project
+eclipse/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
